@@ -7,13 +7,14 @@ namespace CountryExplorer.Models
     {
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
-        public string Name { get; set; }
-        public string OfficialName { get; set; }
-        public string Capital { get; set; }
-        public string Region { get; set; }
-        public string Population { get; set; }
-        public string FlagUrl { get; set; }
-        public string Currencies { get; set; }
-        public string Languages { get; set; }
+
+        public string Name { get; set; } = string.Empty;
+        public string OfficialName { get; set; } = string.Empty;
+        public string Capital { get; set; } = string.Empty;
+        public string Region { get; set; } = string.Empty;
+        public string Population { get; set; } = string.Empty;
+        public string FlagUrl { get; set; } = string.Empty;
+        public string Currencies { get; set; } = string.Empty;
+        public string Languages { get; set; } = string.Empty;
     }
 }
